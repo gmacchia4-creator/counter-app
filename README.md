@@ -51,3 +51,25 @@ counter-app/
 │   └── style.css     # Stili dell'applicazione
 ├── js/
 └──  └── script.js     # Logica del counter e creazione dinamica del DOM
+
+---
+
+## Utilizzo
+
+### Online
+Visita direttamente la demo pubblicata su GitHub Pages:  
+🔗 **(https://gmacchia4-creator.github.io/counter-app/)**
+
+### In locale
+
+1. Clona il repository:
+   ```bash
+   git clone https://github.com/gmacchia4-creator/counter-app.git
+
+2. Apri la cartella del progetto e fai doppio clic sul file `index.html` per avviarlo nel browser.
+
+---
+
+## Autore
+
+Realizzato da **Giulia Macchia (https://github.com/gmacchia4-creator)**
